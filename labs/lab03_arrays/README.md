@@ -515,11 +515,11 @@ Do not commit generated build files.
 
 | Register | Role | Expected | Debugger |
 |---|---|---|---|
-| R0 | base of `numbers` | `0x20000000` | _<>_ |
-| R1 | `numbers[1]` | 20 (`0x14`) | _<>_ |
-| R2 | `numbers[3]` | 40 (`0x28`) | _<>_ |
-| R3 | `numbers[4]` | 50 (`0x32`) | _<>_ |
-| R4 | base of `result` | `0x20000014` | _<>_ |
+| R0 | base of `numbers` | `0x20000000` | 0x20000000 (536870912) |
+| R1 | `numbers[1]` | 20 (`0x14`) | 20 (0x14) |
+| R2 | `numbers[3]` | 40 (`0x28`) | 40 (0x28) |
+| R3 | `numbers[4]` | 50 (`0x32`) | 50 (0x32) |
+| R4 | base of `result` | `0x20000014` | 0x20000014 (536870932) |
 
 ### Answers
 
